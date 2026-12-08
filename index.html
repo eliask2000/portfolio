@@ -1,153 +1,352 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Elias K. Ngina — Data analyst portfolio showcasing analytical projects, dashboards, and evidence-based insights." />
-  <meta name="theme-color" content="#101a2b" />
-  <title>Elias K. Ngina | Data Analyst Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Elias K. Ngina - Data Analyst Portfolio">
+  <title>Elias K. Ngina | Data Analyst</title>
   <style>
-    :root{--bg:#0b1220;--panel:#111c2e;--panel2:#152239;--line:rgba(204,220,244,.12);--text:#edf4ff;--muted:#9eafc8;--mint:#75e0c1;--blue:#7db7ff;--gold:#f3c879;--radius:22px;--max:1160px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 78% 0%,rgba(67,119,173,.17),transparent 38%),var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}button,a{ -webkit-tap-highlight-color:transparent}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
-    .nav{position:sticky;top:0;z-index:10;background:rgba(11,18,32,.84);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.navin{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-.04em}.monogram{width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(135deg,var(--mint),#6eb9e8);color:#0b1828;font-size:13px}.navlinks{display:flex;align-items:center;gap:25px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--mint)}.navcta{border:1px solid rgba(117,224,193,.45);padding:10px 15px;border-radius:12px;color:var(--mint)}
-    .hero{padding:86px 0 64px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:54px}.eyebrow{display:inline-flex;gap:9px;align-items:center;color:var(--mint);font-size:12px;text-transform:uppercase;letter-spacing:.16em;font-weight:700}.dot{width:7px;height:7px;background:var(--mint);border-radius:50%;box-shadow:0 0 14px rgba(117,224,193,.7)}h1,h2,h3,p{margin-top:0}h1{font-family:Manrope,sans-serif;font-size:clamp(42px,6vw,70px);letter-spacing:-.065em;line-height:1.06;margin:20px 0 22px;max-width:720px}h1 span{color:var(--mint)}.lead{color:#b7c6dc;font-size:18px;max-width:620px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 18px;border-radius:13px;font-weight:700;font-size:14px;transition:.2s}.primary{background:var(--mint);color:#0b1828}.primary:hover{transform:translateY(-2px);box-shadow:0 10px 28px #75e0c126}.secondary{border:1px solid var(--line);color:var(--text);background:rgba(255,255,255,.025)}.secondary:hover{border-color:rgba(117,224,193,.5)}
-    .visual{position:relative;border:1px solid var(--line);border-radius:28px;padding:22px;background:linear-gradient(145deg,rgba(21,34,57,.96),rgba(12,22,38,.95));box-shadow:0 28px 90px rgba(0,0,0,.25);overflow:hidden}.visual:before{content:"";position:absolute;width:230px;height:230px;right:-100px;top:-110px;border-radius:50%;background:rgba(117,224,193,.11);filter:blur(2px)}.dashhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;position:relative}.dashhead strong{font-family:Manrope;font-size:14px}.pill{border:1px solid var(--line);border-radius:100px;padding:5px 9px;font-size:10px;color:var(--muted)}.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;position:relative}.kpi{background:rgba(255,255,255,.035);border:1px solid var(--line);padding:14px;border-radius:15px}.kpi small{display:block;color:var(--muted);font-size:11px}.kpi b{display:block;font-family:Manrope;font-size:23px;margin-top:5px}.kpi em{font-size:10px;color:var(--mint);font-style:normal}.chartbox{margin-top:14px;padding:15px;background:rgba(255,255,255,.025);border:1px solid var(--line);border-radius:16px}.charttitle{display:flex;justify-content:space-between;font-size:12px;margin-bottom:10px}.charttitle span{color:var(--muted)}.bars{height:100px;display:flex;align-items:end;gap:10px;padding:8px 5px 0;border-bottom:1px solid var(--line)}.bar{flex:1;border-radius:5px 5px 0 0;background:linear-gradient(180deg,var(--mint),#3d8c94);opacity:.85}.bar:nth-child(2n){background:linear-gradient(180deg,var(--blue),#466eab)}.chartnote{font-size:10px;color:var(--muted);margin-top:10px}
-    section{padding:62px 0}.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:26px}.sectionhead h2{font-family:Manrope;font-size:clamp(28px,4vw,40px);letter-spacing:-.05em;margin:8px 0 0}.sectionhead p{color:var(--muted);max-width:490px;margin-bottom:3px;font-size:14px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(150deg,rgba(20,33,54,.9),rgba(15,25,42,.8));padding:23px;min-height:260px;display:flex;flex-direction:column;transition:.22s}.card:hover{transform:translateY(-4px);border-color:rgba(117,224,193,.35)}.cardtop{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px}.iconbox{width:43px;height:43px;border-radius:13px;display:grid;place-items:center;background:rgba(117,224,193,.1);color:var(--mint);font-size:20px}.tag{font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:var(--gold);border:1px solid rgba(243,200,121,.25);border-radius:100px;padding:5px 8px}.card h3{font-family:Manrope;font-size:19px;line-height:1.35;letter-spacing:-.025em;margin-bottom:10px}.card p{color:var(--muted);font-size:13px;margin-bottom:18px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}.tags span{font-size:10px;color:#bdcce1;background:rgba(255,255,255,.05);padding:5px 8px;border-radius:7px}
-    .aboutgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:24px}.aboutpanel,.skillspanel{border:1px solid var(--line);border-radius:var(--radius);background:rgba(17,28,46,.76);padding:28px}.aboutpanel h3,.skillspanel h3{font-family:Manrope;font-size:21px;letter-spacing:-.03em}.aboutpanel p{font-size:14px;color:var(--muted)}.credential{display:flex;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}.credential:last-child{border:0}.check{color:var(--mint);font-size:17px}.credential b{display:block;font-size:13px}.credential small{display:block;color:var(--muted);font-size:12px}.skillgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}.skill{padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.02)}.skill b{display:block;font-size:13px}.skill small{color:var(--muted);font-size:11px}
-    .process{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{border-top:1px solid rgba(117,224,193,.4);padding:17px 13px 0}.step strong{font-family:Manrope;color:var(--mint);font-size:12px;letter-spacing:.1em}.step h3{font-size:15px;margin:10px 0 7px}.step p{color:var(--muted);font-size:12px}
-    .contactbox{border:1px solid rgba(117,224,193,.2);background:radial-gradient(ellipse at 100% 0%,rgba(117,224,193,.09),transparent 45%),var(--panel);padding:38px;border-radius:26px;display:flex;align-items:center;justify-content:space-between;gap:30px}.contactbox h2{font-family:Manrope;font-size:clamp(27px,4vw,40px);letter-spacing:-.05em;margin-bottom:8px}.contactbox p{color:var(--muted);margin-bottom:0;max-width:540px}.socials{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}.socials a{border:1px solid var(--line);border-radius:10px;padding:8px 11px;color:#c5d4e9;font-size:12px}.socials a:hover{color:var(--mint);border-color:rgba(117,224,193,.45)}footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:12px}.footin{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footin span{color:#d9e5f5}
-    @media(max-width:850px){.hero{grid-template-columns:1fr;gap:35px;padding-top:62px}.visual{max-width:560px}.cards{grid-template-columns:repeat(2,1fr)}.aboutgrid{grid-template-columns:1fr}.contactbox{align-items:flex-start;flex-direction:column}.process{grid-template-columns:repeat(2,1fr)}}
-    @media(max-width:560px){.wrap{width:min(100% - 28px,var(--max))}.navin{height:66px}.navlinks{gap:13px;font-size:12px}.navlinks a:not(.navcta){display:none}.hero{padding:49px 0 40px}h1{font-size:44px}.lead{font-size:16px}.cards{grid-template-columns:1fr}.sectionhead{display:block}.sectionhead p{margin-top:12px}.kpi b{font-size:20px}.aboutpanel,.skillspanel{padding:21px}.contactbox{padding:25px}.process{grid-template-columns:1fr 1fr}.bar{min-width:0}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+    :root {
+      --cream: #f6f1e8;
+      --white: #fffdf8;
+      --dark: #252b27;
+      --green: #405b49;
+      --gold: #b18b50;
+      --muted: #77776e;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--cream);
+      color: var(--dark);
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 8%;
+      border-bottom: 1px solid #ded6c8;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      font-family: Georgia, serif;
+      font-size: 23px;
+      font-weight: bold;
+      color: var(--green);
+    }
+
+    nav a {
+      color: var(--dark);
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 14px;
+    }
+
+    nav a:hover { color: var(--gold); }
+
+    .hero {
+      padding: 90px 8%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 45px;
+      flex-wrap: wrap;
+    }
+
+    .hero-text { flex: 1; min-width: 260px; }
+
+    .eyebrow {
+      color: var(--gold);
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(40px, 7vw, 68px);
+      line-height: 1.12;
+      margin: 20px 0;
+    }
+
+    h1 span { color: var(--green); }
+
+    .hero-text p {
+      max-width: 570px;
+      color: var(--muted);
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--green);
+      color: white;
+      text-decoration: none;
+      padding: 13px 25px;
+      border-radius: 3px;
+      margin: 5px 8px 5px 0;
+      font-size: 14px;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1px solid var(--green);
+      color: var(--green);
+    }
+
+    .portrait {
+      width: 290px;
+      height: 350px;
+      background: #e5ddcf;
+      border: 8px solid var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--muted);
+      padding: 20px;
+      box-shadow: 0 10px 35px #00000012;
+    }
+
+    section { padding: 65px 8%; }
+
+    .section-title {
+      font-family: Georgia, serif;
+      font-size: 34px;
+      margin-bottom: 12px;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      max-width: 650px;
+      margin-bottom: 30px;
+    }
+
+    .about {
+      background: var(--white);
+    }
+
+    .skills, .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 20px;
+      margin-top: 25px;
+    }
+
+    .card {
+      background: var(--white);
+      padding: 25px;
+      border: 1px solid #e7dfd2;
+      border-radius: 4px;
+    }
+
+    .card h3 {
+      color: var(--green);
+      font-family: Georgia, serif;
+      font-size: 21px;
+      margin-bottom: 12px;
+    }
+
+    .card p, .card li {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .card ul { padding-left: 18px; }
+
+    .tag {
+      display: inline-block;
+      background: #eae3d6;
+      padding: 5px 10px;
+      margin: 5px 3px;
+      font-size: 12px;
+      color: var(--green);
+      border-radius: 3px;
+    }
+
+    .contact {
+      background: var(--green);
+      color: white;
+      text-align: center;
+    }
+
+    .contact p { margin: 12px 0 25px; color: #e6e9e4; }
+
+    .contact a {
+      color: #f3d9a8;
+      text-decoration: none;
+      margin: 8px;
+    }
+
+    footer {
+      padding: 25px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    @media(max-width: 600px) {
+      nav { justify-content: center; }
+      nav a { margin: 5px 8px; }
+      .hero { padding-top: 55px; }
+      .portrait { width: 100%; height: 300px; }
+    }
   </style>
 </head>
+
 <body>
-  <nav class="nav">
-    <div class="wrap navin">
-      <a class="brand" href="#home" aria-label="Elias K Ngina home"><span class="monogram">EK</span><span>Elias K. Ngina</span></a>
-      <div class="navlinks">
-        <a href="#projects">Projects</a><a href="#about">About</a><a href="#approach">Approach</a><a class="navcta" href="#contact">Contact ↗</a>
-      </div>
+
+<nav>
+  <div class="logo">EKN.</div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-text">
+    <div class="eyebrow">Data Analytics | Business Insights</div>
+    <h1>Hello, I'm <span>Elias K. Ngina.</span></h1>
+    <p>
+      Mathematics and Applied Statistics graduate passionate about
+      transforming data into meaningful insights that support
+      better decisions and solve real-world problems.
+    </p>
+    <a class="btn" href="#projects">Explore My Work</a>
+    <a class="btn btn-outline" href="#contact">Get In Touch</a>
+  </div>
+
+  <div class="portrait">
+    <p>Your professional photograph will appear here.</p>
+  </div>
+</header>
+
+<section class="about" id="about">
+  <h2 class="section-title">About Me</h2>
+  <p class="section-intro">
+    I am a Mathematics and Applied Statistics graduate with an
+    interest in data analytics, business intelligence and
+    evidence-based decision-making.
+  </p>
+  <p>
+    My background in customer service and logistics has helped me
+    understand the importance of accurate records, operational
+    efficiency and customer experience. I am developing my
+    analytical skills to turn information into actionable insights.
+  </p>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">My Skills</h2>
+  <p class="section-intro">My current learning and professional toolkit.</p>
+
+  <div class="skills">
+    <div class="card">
+      <h3>Data Analysis</h3>
+      <span class="tag">Excel</span>
+      <span class="tag">SQL</span>
+      <span class="tag">Data Cleaning</span>
+      <span class="tag">Statistics</span>
     </div>
-  </nav>
-  <main>
-    <header class="wrap hero" id="home">
-      <div>
-        <div class="eyebrow"><span class="dot"></span> Data analysis · Business insights</div>
-        <h1>Turning data into <span>clear decisions.</span></h1>
-        <p class="lead">I'm Elias K. Ngina, a data analyst with a background in Mathematics and Applied Statistics, customer service, and logistics operations. I use data to uncover patterns, explain performance, and support better decisions.</p>
-        <div class="actions">
-          <a class="btn primary" href="#projects">Explore my projects <span>↘</span></a>
-          <a class="btn secondary" href="mailto:eliaskngina@gmail.com">Get in touch ↗</a>
-        </div>
-      </div>
-      <div class="visual" aria-label="Illustrative analytics dashboard preview">
-        <div class="dashhead"><strong>Analytics workspace</strong><span class="pill">PORTFOLIO PREVIEW</span></div>
-        <div class="kpis">
-          <div class="kpi"><small>Data quality</small><b>01 <em>→</em></b><small>Start with reliable data</small></div>
-          <div class="kpi"><small>Business context</small><b>02 <em>→</em></b><small>Ask the right question</small></div>
-        </div>
-        <div class="chartbox">
-          <div class="charttitle"><strong>From raw data to insight</strong><span>Workflow illustration</span></div>
-          <div class="bars" aria-hidden="true"><div class="bar" style="height:36%"></div><div class="bar" style="height:52%"></div><div class="bar" style="height:44%"></div><div class="bar" style="height:72%"></div><div class="bar" style="height:60%"></div><div class="bar" style="height:88%"></div><div class="bar" style="height:76%"></div><div class="bar" style="height:96%"></div></div>
-          <p class="chartnote">Decorative preview only — not real business results. Project dashboards will use sourced datasets and documented calculations.</p>
-        </div>
-      </div>
-    </header>
+    <div class="card">
+      <h3>Business Skills</h3>
+      <span class="tag">Problem Solving</span>
+      <span class="tag">Communication</span>
+      <span class="tag">Customer Service</span>
+      <span class="tag">Record Keeping</span>
+    </div>
+    <div class="card">
+      <h3>Professional Development</h3>
+      <span class="tag">McKinsey Forward</span>
+      <span class="tag">ALX Foundations</span>
+      <span class="tag">Data Science - In Progress</span>
+    </div>
+  </div>
+</section>
 
-    <section id="projects">
-      <div class="wrap">
-        <div class="sectionhead">
-          <div><div class="eyebrow">Selected work</div><h2>Projects built around real questions.</h2></div>
-          <p>Each case study will explain the question, source data, methods, findings, and limitations — not just display charts.</p>
-        </div>
-        <div class="cards">
-          <article class="card">
-            <div class="cardtop"><div class="iconbox">⌁</div><span class="tag">In development</span></div>
-            <h3>Kenya Rainfall & Flooding Insights</h3>
-            <p>Explore historical rainfall patterns and seasonality using documented public climate data. The analysis will distinguish rainfall trends from flood impacts, which require separate evidence.</p>
-            <div class="tags"><span>Data cleaning</span><span>Time series</span><span>Visualization</span></div>
-          </article>
-          <article class="card">
-            <div class="cardtop"><div class="iconbox">▤</div><span class="tag">Planned</span></div>
-            <h3>Sales Performance Analysis</h3>
-            <p>Analyze revenue, cost, profit, and product performance with a clearly documented dataset and business-focused recommendations.</p>
-            <div class="tags"><span>Excel</span><span>SQL</span><span>Power BI</span></div>
-          </article>
-          <article class="card">
-            <div class="cardtop"><div class="iconbox">↗</div><span class="tag">Planned</span></div>
-            <h3>Logistics Operations Dashboard</h3>
-            <p>Investigate delivery performance, turnaround time, and operational bottlenecks using public or transparently labeled practice data.</p>
-            <div class="tags"><span>KPIs</span><span>Operations</span><span>Reporting</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
+<section class="about" id="projects">
+  <h2 class="section-title">Featured Projects</h2>
+  <p class="section-intro">
+    Practical projects demonstrating my interest in using data
+    to understand business performance and community challenges.
+  </p>
 
-    <section id="about">
-      <div class="wrap">
-        <div class="sectionhead"><div><div class="eyebrow">About me</div><h2>Analytical thinking. Practical context.</h2></div></div>
-        <div class="aboutgrid">
-          <div class="aboutpanel">
-            <h3>A little about my journey</h3>
-            <p>I hold a BSc in Mathematics and Applied Statistics and have experience in customer service, parcel handling, record keeping, and logistics support. I'm building on that foundation with data analytics and professional development, with the goal of turning operational questions into useful evidence.</p>
-            <p>My portfolio is a work in progress. Projects will be added as their data, calculations, and findings are verified.</p>
-          </div>
-          <div class="skillspanel">
-            <h3>Skills & professional development</h3>
-            <div class="skillgrid">
-              <div class="skill"><b>Data analytics</b><small>Data cleaning, exploration, reporting</small></div>
-              <div class="skill"><b>Excel & Power BI</b><small>Spreadsheets and dashboards</small></div>
-              <div class="skill"><b>SQL</b><small>Querying and data preparation</small></div>
-              <div class="skill"><b>Business context</b><small>Customer service and logistics</small></div>
-            </div>
-            <div style="margin-top:20px">
-              <div class="credential"><span class="check">✓</span><div><b>BSc Mathematics and Applied Statistics</b><small>University of Eastern Africa, Baraton</small></div></div>
-              <div class="credential"><span class="check">✓</span><div><b>Data Analytics</b><small>Completed — add provider and completion date if desired</small></div></div>
-              <div class="credential"><span class="check">✓</span><div><b>McKinsey Forward</b><small>Completed</small></div></div>
-              <div class="credential"><span class="check">✓</span><div><b>ALX Professional Foundations</b><small>Completed</small></div></div>
-              <div class="credential"><span class="check">↗</span><div><b>ALX Data Science</b><small>In progress</small></div></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+  <div class="cards">
+    <div class="card">
+      <h3>Sales & Business Performance</h3>
+      <p>
+        An analytical project exploring sales trends, business
+        performance and opportunities for better decision-making.
+      </p>
+      <span class="tag">Business Analytics</span>
+      <span class="tag">Data Analysis</span>
+    </div>
 
-    <section id="approach">
-      <div class="wrap">
-        <div class="sectionhead"><div><div class="eyebrow">My approach</div><h2>Trust the process, explain the result.</h2></div><p>Good analysis is more than a polished dashboard. It should be reproducible, honest about uncertainty, and useful to the person making a decision.</p></div>
-        <div class="process">
-          <div class="step"><strong>01 / DEFINE</strong><h3>Clarify the question</h3><p>Translate a business or public-interest problem into answerable questions.</p></div>
-          <div class="step"><strong>02 / PREPARE</strong><h3>Check the data</h3><p>Document sources, missing values, definitions, and data quality issues.</p></div>
-          <div class="step"><strong>03 / ANALYZE</strong><h3>Test the evidence</h3><p>Use transparent calculations, comparisons, and appropriate visualizations.</p></div>
-          <div class="step"><strong>04 / COMMUNICATE</strong><h3>Make it actionable</h3><p>Explain findings, limitations, and practical next steps in plain language.</p></div>
-        </div>
-      </div>
-    </section>
+    <div class="card">
+      <h3>Kenya Flooding Analysis</h3>
+      <p>
+        Exploring rainfall and flooding patterns in Kenya,
+        highlighting the importance of data in community
+        awareness and disaster preparedness.
+      </p>
+      <span class="tag">Research</span>
+      <span class="tag">Data Storytelling</span>
+    </div>
+  </div>
+</section>
 
-    <section id="contact">
-      <div class="wrap">
-        <div class="contactbox">
-          <div><div class="eyebrow">Let's connect</div><h2>Have a data question or opportunity?</h2><p>I'm interested in data analyst opportunities, practical projects, and conversations with people using data to solve real problems.</p>
-            <div class="socials">
-              <!-- Replace # with your exact profile URLs before publishing -->
-              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-              <a href="https://medium.com/" target="_blank" rel="noopener noreferrer">Medium ↗</a>
-              <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
-              <a href="https://x.com/" target="_blank" rel="noopener noreferrer">X ↗</a>
-              <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
-              <a href="https://github.com/eliask2000" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-            </div>
-          </div>
-          <a class="btn primary" href="mailto:eliaskngina@gmail.com">Email me ↗</a>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer><div class="wrap footin"><div>© <span id="year"></span> <span>Elias K. Ngina</span>. Built to grow with the work.</div><div>Data first. Insights with purpose.</div></div></footer>
-  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<section id="experience">
+  <h2 class="section-title">Education & Experience</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Education</h3>
+      <p><strong>BSc Mathematics and Applied Statistics</strong></p>
+      <p>University of Eastern Africa, Baraton</p>
+      <p>Second Class Upper Division</p>
+    </div>
+    <div class="card">
+      <h3>Professional Experience</h3>
+      <p><strong>Genesis Coaches / National Courier Service</strong></p>
+      <p>Customer Service & Logistics Assistance</p>
+      <ul>
+        <li>Customer service and communication</li>
+        <li>Parcel dispatch and receiving</li>
+        <li>Record keeping and office operations</li>
+        <li>Financial transactions</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="section-title">Let's Connect</h2>
+  <p>I am open to data analytics opportunities, internships and professional connections.</p>
+  <a href="https://www.linkedin.com/">LinkedIn</a>
+  <a href="https://eliask2000.github.io/portfolio/">Portfolio</a>
+  <a href="mailto:YOUR_EMAIL@example.com">Email Me</a>
+</section>
+
+<footer>
+  © 2026 Elias K. Ngina | Data Analytics Portfolio
+</footer>
+
 </body>
 </html>
