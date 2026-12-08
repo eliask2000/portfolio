@@ -4,8 +4,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Elias K. Ngina - Data Analyst Portfolio">
-  <title>Elias K. Ngina | Data Analyst</title>
+  <meta name="description" content="Elias K. Ngina - Mathematics and Applied Statistics graduate developing expertise in data analytics and business intelligence.">
+  <meta name="author" content="Elias K. Ngina">
+  <title>Elias K. Ngina | Data Analytics Portfolio</title>
+
   <style>
     :root {
       --cream: #f6f1e8;
@@ -14,6 +16,7 @@
       --green: #405b49;
       --gold: #b18b50;
       --muted: #77776e;
+      --border: #e4dccf;
     }
 
     * {
@@ -22,7 +25,9 @@
       box-sizing: border-box;
     }
 
-    html { scroll-behavior: smooth; }
+    html {
+      scroll-behavior: smooth;
+    }
 
     body {
       background: var(--cream);
@@ -31,21 +36,26 @@
       line-height: 1.7;
     }
 
+    a {
+      transition: 0.3s ease;
+    }
+
     nav {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 22px 8%;
-      border-bottom: 1px solid #ded6c8;
+      padding: 20px 8%;
+      border-bottom: 1px solid var(--border);
       flex-wrap: wrap;
       gap: 15px;
     }
 
     .logo {
       font-family: Georgia, serif;
-      font-size: 23px;
+      font-size: 25px;
       font-weight: bold;
       color: var(--green);
+      letter-spacing: 2px;
     }
 
     nav a {
@@ -55,18 +65,23 @@
       font-size: 14px;
     }
 
-    nav a:hover { color: var(--gold); }
+    nav a:hover {
+      color: var(--gold);
+    }
 
     .hero {
-      padding: 90px 8%;
+      padding: 85px 8%;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 45px;
+      gap: 55px;
       flex-wrap: wrap;
     }
 
-    .hero-text { flex: 1; min-width: 260px; }
+    .hero-text {
+      flex: 1;
+      min-width: 260px;
+    }
 
     .eyebrow {
       color: var(--gold);
@@ -78,17 +93,19 @@
 
     h1 {
       font-family: Georgia, serif;
-      font-size: clamp(40px, 7vw, 68px);
-      line-height: 1.12;
+      font-size: clamp(40px, 6vw, 65px);
+      line-height: 1.15;
       margin: 20px 0;
     }
 
-    h1 span { color: var(--green); }
+    h1 span {
+      color: var(--green);
+    }
 
     .hero-text p {
-      max-width: 570px;
+      max-width: 580px;
       color: var(--muted);
-      margin-bottom: 28px;
+      margin-bottom: 25px;
     }
 
     .btn {
@@ -102,76 +119,100 @@
       font-size: 14px;
     }
 
+    .btn:hover {
+      background: var(--gold);
+    }
+
     .btn-outline {
       background: transparent;
       border: 1px solid var(--green);
       color: var(--green);
     }
 
-    .portrait {
-  width: 290px;
-  height: 350px;
-  background: #e5ddcf;
-  border: 8px solid var(--white);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  color: var(--muted);
-  padding: 20px;
-  box-shadow: 0 10px 35px #00000012;
-}
+    .btn-outline:hover {
+      color: white;
+    }
 
-.portrait img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-    section { padding: 65px 8%; }
+    .portrait {
+      width: 290px;
+      height: 350px;
+      flex-shrink: 0;
+      background: #e5ddcf;
+      border: 8px solid var(--white);
+      box-shadow: 0 10px 35px #00000012;
+      overflow: hidden;
+    }
+
+    .portrait img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    section {
+      padding: 70px 8%;
+    }
+
+    .about,
+    .education {
+      background: var(--white);
+    }
 
     .section-title {
       font-family: Georgia, serif;
-      font-size: 34px;
+      font-size: 36px;
       margin-bottom: 12px;
     }
 
     .section-intro {
       color: var(--muted);
-      max-width: 650px;
+      max-width: 700px;
       margin-bottom: 30px;
     }
 
-    .about {
-      background: var(--white);
+    .about-content {
+      max-width: 850px;
+      color: var(--muted);
     }
 
-    .skills, .cards {
+    .about-content p {
+      margin-bottom: 15px;
+    }
+
+    .skills,
+    .cards {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 20px;
-      margin-top: 25px;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 22px;
+      margin-top: 28px;
     }
 
     .card {
       background: var(--white);
-      padding: 25px;
-      border: 1px solid #e7dfd2;
+      padding: 27px;
+      border: 1px solid var(--border);
       border-radius: 4px;
     }
 
     .card h3 {
       color: var(--green);
       font-family: Georgia, serif;
-      font-size: 21px;
+      font-size: 22px;
       margin-bottom: 12px;
     }
 
-    .card p, .card li {
+    .card p,
+    .card li {
       color: var(--muted);
       font-size: 14px;
     }
 
-    .card ul { padding-left: 18px; }
+    .card ul {
+      padding-left: 19px;
+      margin-top: 10px;
+    }
 
     .tag {
       display: inline-block;
@@ -183,18 +224,65 @@
       border-radius: 3px;
     }
 
+    .project-status {
+      display: inline-block;
+      color: var(--gold);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .education-item {
+      border-left: 3px solid var(--gold);
+      padding: 5px 0 5px 20px;
+      margin: 22px 0;
+    }
+
+    .education-item h3 {
+      color: var(--green);
+      font-family: Georgia, serif;
+      font-size: 21px;
+    }
+
+    .education-item p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
     .contact {
       background: var(--green);
       color: white;
       text-align: center;
     }
 
-    .contact p { margin: 12px 0 25px; color: #e6e9e4; }
+    .contact .section-title {
+      color: white;
+    }
 
-    .contact a {
+    .contact p {
+      margin: 12px auto 25px;
+      color: #e6e9e4;
+      max-width: 600px;
+    }
+
+    .contact-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+
+    .contact-links a {
       color: #f3d9a8;
       text-decoration: none;
-      margin: 8px;
+      font-size: 15px;
+    }
+
+    .contact-links a:hover {
+      color: white;
+      text-decoration: underline;
     }
 
     footer {
@@ -204,154 +292,396 @@
       color: var(--muted);
     }
 
-    @media(max-width: 600px) {
-      nav { justify-content: center; }
-      nav a { margin: 5px 8px; }
-      .hero { padding-top: 55px; }
-      .portrait { width: 100%; height: 300px; }
+    @media (max-width: 650px) {
+      nav {
+        justify-content: center;
+      }
+
+      nav div:last-child {
+        text-align: center;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 5px 8px;
+      }
+
+      .hero {
+        padding-top: 55px;
+        gap: 30px;
+      }
+
+      .portrait {
+        width: 100%;
+        max-width: 320px;
+        height: 350px;
+        margin: 0 auto;
+      }
+
+      .section-title {
+        font-size: 30px;
+      }
     }
   </style>
 </head>
 
 <body>
 
-<nav>
-  <div class="logo">EKN.</div>
-  <div>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#experience">Experience</a>
-    <a href="#contact">Contact</a>
-  </div>
-</nav>
+  <!-- NAVIGATION -->
 
-<header class="hero">
-  <div class="hero-text">
-    <div class="eyebrow">Data Analytics | Business Insights</div>
-    <h1>Hello, I'm <span>Elias K. Ngina.</span></h1>
-    <p>
-      Mathematics and Applied Statistics graduate passionate about
-      transforming data into meaningful insights that support
-      better decisions and solve real-world problems.
+  <nav>
+    <div class="logo">EKN.</div>
+
+    <div>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+
+  <header class="hero">
+
+    <div class="hero-text">
+
+      <div class="eyebrow">
+        Mathematics | Data Analytics | Business Insights
+      </div>
+
+      <h1>
+        Hello, I'm <span>Elias K. Ngina.</span>
+      </h1>
+
+      <p>
+        A Mathematics and Applied Statistics graduate passionate
+        about transforming data into meaningful insights that
+        support better decisions and solve real-world problems.
+      </p>
+
+      <p>
+        I am continuously developing my analytical capabilities,
+        business understanding and data storytelling skills.
+      </p>
+
+      <a class="btn" href="#projects">Explore My Work</a>
+
+      <a class="btn btn-outline"
+         href="https://www.linkedin.com/in/elias-ngina-488b6b15a/"
+         target="_blank"
+         rel="noopener noreferrer">
+        Connect on LinkedIn
+      </a>
+
+    </div>
+
+    <div class="portrait">
+      <img
+        src="./elias-profile.png"
+        alt="Professional photograph of Elias K. Ngina">
+    </div>
+
+  </header>
+
+  <!-- ABOUT SECTION -->
+
+  <section class="about" id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <p class="section-intro">
+      Understanding data is not just about numbers.
+      It is about discovering patterns, asking better questions
+      and making informed decisions.
     </p>
-    <a class="btn" href="#projects">Explore My Work</a>
-    <a class="btn btn-outline" href="#contact">Get In Touch</a>
-  </div>
 
-  <div class="portrait">
-  <img src="elias-profile.jpg" alt="Elias K. Ngina">
-</div>
-</header>
+    <div class="about-content">
 
-<section class="about" id="about">
-  <h2 class="section-title">About Me</h2>
-  <p class="section-intro">
-    I am a Mathematics and Applied Statistics graduate with an
-    interest in data analytics, business intelligence and
-    evidence-based decision-making.
-  </p>
-  <p>
-    My background in customer service and logistics has helped me
-    understand the importance of accurate records, operational
-    efficiency and customer experience. I am developing my
-    analytical skills to turn information into actionable insights.
-  </p>
-</section>
-
-<section id="skills">
-  <h2 class="section-title">My Skills</h2>
-  <p class="section-intro">My current learning and professional toolkit.</p>
-
-  <div class="skills">
-    <div class="card">
-      <h3>Data Analysis</h3>
-      <span class="tag">Excel</span>
-      <span class="tag">SQL</span>
-      <span class="tag">Data Cleaning</span>
-      <span class="tag">Statistics</span>
-    </div>
-    <div class="card">
-      <h3>Business Skills</h3>
-      <span class="tag">Problem Solving</span>
-      <span class="tag">Communication</span>
-      <span class="tag">Customer Service</span>
-      <span class="tag">Record Keeping</span>
-    </div>
-    <div class="card">
-      <h3>Professional Development</h3>
-      <span class="tag">McKinsey Forward</span>
-      <span class="tag">ALX Foundations</span>
-      <span class="tag">Data Science - In Progress</span>
-    </div>
-  </div>
-</section>
-
-<section class="about" id="projects">
-  <h2 class="section-title">Featured Projects</h2>
-  <p class="section-intro">
-    Practical projects demonstrating my interest in using data
-    to understand business performance and community challenges.
-  </p>
-
-  <div class="cards">
-    <div class="card">
-      <h3>Sales & Business Performance</h3>
       <p>
-        An analytical project exploring sales trends, business
-        performance and opportunities for better decision-making.
+        I hold a Bachelor of Science degree in Mathematics and
+        Applied Statistics from the University of Eastern Africa,
+        Baraton, graduating with Second Class Upper Division.
       </p>
-      <span class="tag">Business Analytics</span>
-      <span class="tag">Data Analysis</span>
-    </div>
 
-    <div class="card">
-      <h3>Kenya Flooding Analysis</h3>
       <p>
-        Exploring rainfall and flooding patterns in Kenya,
-        highlighting the importance of data in community
-        awareness and disaster preparedness.
+        My professional background in customer service and
+        logistics has exposed me to operational processes,
+        financial transactions, record keeping and the importance
+        of delivering quality customer experiences.
       </p>
-      <span class="tag">Research</span>
-      <span class="tag">Data Storytelling</span>
-    </div>
-  </div>
-</section>
 
-<section id="experience">
-  <h2 class="section-title">Education & Experience</h2>
-  <div class="cards">
-    <div class="card">
-      <h3>Education</h3>
-      <p><strong>BSc Mathematics and Applied Statistics</strong></p>
-      <p>University of Eastern Africa, Baraton</p>
+      <p>
+        I am building my capabilities in data analytics through
+        continuous learning and practical development with ALX.
+        My interests include business analytics, data-driven
+        decision-making, research and communicating insights
+        effectively.
+      </p>
+
+      <p>
+        My long-term goal is to become a professional data analyst
+        who uses evidence and analytical thinking to address
+        business and societal challenges.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- SKILLS SECTION -->
+
+  <section id="skills">
+
+    <h2 class="section-title">Skills & Development</h2>
+
+    <p class="section-intro">
+      My analytical foundation, developing technical capabilities
+      and professional skills.
+    </p>
+
+    <div class="skills">
+
+      <div class="card">
+        <h3>Analytical Foundation</h3>
+        <span class="tag">Mathematics</span>
+        <span class="tag">Applied Statistics</span>
+        <span class="tag">Analytical Thinking</span>
+        <span class="tag">Problem Solving</span>
+      </div>
+
+      <div class="card">
+        <h3>Developing Technical Skills</h3>
+        <span class="tag">Microsoft Excel</span>
+        <span class="tag">SQL</span>
+        <span class="tag">Data Cleaning</span>
+        <span class="tag">Data Interpretation</span>
+        <span class="tag">Data Storytelling</span>
+      </div>
+
+      <div class="card">
+        <h3>Business & Professional Skills</h3>
+        <span class="tag">Communication</span>
+        <span class="tag">Customer Service</span>
+        <span class="tag">Record Keeping</span>
+        <span class="tag">Leadership</span>
+        <span class="tag">Business Understanding</span>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PROJECTS SECTION -->
+
+  <section class="about" id="projects">
+
+    <h2 class="section-title">Featured Projects</h2>
+
+    <p class="section-intro">
+      My areas of practical exploration and portfolio development,
+      focused on using analytical thinking to understand real-world
+      challenges.
+    </p>
+
+    <div class="cards">
+
+      <div class="card">
+
+        <span class="project-status">Portfolio project in development</span>
+
+        <h3>Sales & Business Performance Analysis</h3>
+
+        <p>
+          Exploring sales performance, business trends and
+          opportunities for improving operational and
+          business decisions through data.
+        </p>
+
+        <span class="tag">Business Analytics</span>
+        <span class="tag">Sales Analysis</span>
+        <span class="tag">Data Interpretation</span>
+
+      </div>
+
+      <div class="card">
+
+        <span class="project-status">Portfolio project in development</span>
+
+        <h3>Kenya Rainfall & Flooding Analysis</h3>
+
+        <p>
+          Exploring rainfall patterns and flooding challenges
+          in Kenya, with an interest in using data to support
+          community awareness and disaster preparedness.
+        </p>
+
+        <span class="tag">Research</span>
+        <span class="tag">Data Storytelling</span>
+        <span class="tag">Social Impact</span>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- EDUCATION SECTION -->
+
+  <section class="education" id="education">
+
+    <h2 class="section-title">Education & Certifications</h2>
+
+    <p class="section-intro">
+      My academic background and commitment to continuous learning.
+    </p>
+
+    <div class="education-item">
+
+      <h3>University of Eastern Africa, Baraton</h3>
+
+      <p>Bachelor of Science in Mathematics and Applied Statistics</p>
+
       <p>Second Class Upper Division</p>
-    </div>
-    <div class="card">
-      <h3>Professional Experience</h3>
-      <p><strong>Genesis Coaches / National Courier Service</strong></p>
-      <p>Customer Service & Logistics Assistance</p>
-      <ul>
-        <li>Customer service and communication</li>
-        <li>Parcel dispatch and receiving</li>
-        <li>Record keeping and office operations</li>
-        <li>Financial transactions</li>
-      </ul>
-    </div>
-  </div>
-</section>
 
-<section class="contact" id="contact">
-  <h2 class="section-title">Let's Connect</h2>
-  <p>I am open to data analytics opportunities, internships and professional connections.</p>
-  <a href="https://www.linkedin.com/">LinkedIn</a>
-  <a href="https://eliask2000.github.io/portfolio/">Portfolio</a>
-  <a href="mailto:YOUR_EMAIL@example.com">Email Me</a>
-</section>
+    </div>
 
-<footer>
-  © 2026 Elias K. Ngina | Data Analytics Portfolio
-</footer>
+    <div class="education-item">
+
+      <h3>ALX</h3>
+
+      <p>Professional Foundations - Completed</p>
+
+      <p>
+        Developing professional capabilities in communication,
+        leadership, entrepreneurial thinking and workplace readiness.
+      </p>
+
+    </div>
+
+    <div class="education-item">
+
+      <h3>McKinsey & Company</h3>
+
+      <p>McKinsey Forward Program - Completed</p>
+
+      <p>
+        Professional development in communication, resilience,
+        digital essentials, business and problem solving.
+      </p>
+
+    </div>
+
+    <div class="education-item">
+
+      <h3>ALX - Data Analytics Learning</h3>
+
+      <p>
+        Building practical data analytics skills through
+        continuous learning, analytical exercises and
+        professional development.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- EXPERIENCE SECTION -->
+
+  <section id="experience">
+
+    <h2 class="section-title">Professional Experience</h2>
+
+    <p class="section-intro">
+      Experience in customer service, logistics support
+      and day-to-day business operations.
+    </p>
+
+    <div class="cards">
+
+      <div class="card">
+
+        <h3>Genesis Coaches / National Courier Service</h3>
+
+        <p><strong>Customer Service & Logistics Assistance</strong></p>
+
+        <ul>
+          <li>Assisting customers with parcel enquiries and services.</li>
+          <li>Receiving and dispatching parcels.</li>
+          <li>Maintaining accurate records and documentation.</li>
+          <li>Handling financial transactions.</li>
+          <li>Supporting office administration and daily operations.</li>
+        </ul>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Transferable Professional Strengths</h3>
+
+        <ul>
+          <li>Customer relationship management.</li>
+          <li>Communication and problem solving.</li>
+          <li>Attention to detail.</li>
+          <li>Operational coordination.</li>
+          <li>Record management and accountability.</li>
+        </ul>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT SECTION -->
+
+  <section class="contact" id="contact">
+
+    <h2 class="section-title">Let's Connect</h2>
+
+    <p>
+      I am open to data analytics opportunities, internships,
+      collaborations and professional connections.
+      Let's connect and explore opportunities to create value through data.
+    </p>
+
+    <div class="contact-links">
+
+      <a href="mailto:eliaskngina@gmail.com">
+        Email Me
+      </a>
+
+      <a href="https://www.linkedin.com/in/elias-ngina-488b6b15a/"
+         target="_blank"
+         rel="noopener noreferrer">
+        LinkedIn Profile
+      </a>
+
+      <a href="https://eliask2000.github.io/portfolio/"
+         target="_blank"
+         rel="noopener noreferrer">
+        My Portfolio
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <p>
+      © 2026 Elias K. Ngina. All Rights Reserved.
+    </p>
+
+    <p>
+      Learning. Analysing. Growing.
+    </p>
+
+  </footer>
 
 </body>
 </html>
